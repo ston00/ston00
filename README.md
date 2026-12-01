@@ -1,7 +1,7 @@
 <h1 align="left"> <Strong>Hi 👋, I'm Steven</Strong></h1>
 <h3 align="left"> <Strong>🖥 I am passionate about building well-thought out infrastructure and making sure systems run smoothly. </Strong></h3>
 
-- 🔭 I’m currently working towards an A.A.S in **Cloud Computing & Networking** at Montgomery College to develop a better foundation in Cloud & Network Infrastructure
+- 🔭 I’m currently working towards an A.A.S in **Cloud Computing & Networking** at Montgomery College to develop a better understanding on how Cloud & Network Infrastructure work and how they they can be utilzied along side AI.
 
 - ⚡ Fun fact **I enjoy weightlifting, art, chess, and tennis.**
 
