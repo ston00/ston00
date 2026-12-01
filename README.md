@@ -3,7 +3,7 @@
 
 - 🔭 I’m currently working towards an A.A.S in **Cloud Computing & Networking** at Montgomery College to develop a better understanding on how Cloud & Network Infrastructure work and how they they can be utilzied along side AI.
 
-- ⚡ Fun fact **I enjoy weightlifting, art, chess, and tennis.**
+- ⚡ Hobbies **I enjoy are weightlifting, travel, cooking, chess, tennis, and other ways to levrage AI into my daily routine.**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
