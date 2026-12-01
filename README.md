@@ -1,16 +1,17 @@
 <h1 align="left"> <Strong>Hi 👋, I'm Steven</Strong></h1>
-<h3 align="left"> <Strong>🖥 A passionate Cloud and Data Engineer </Strong></h3>
+<h3 align="left"> <Strong>🖥 I am passionate about building well-thought out infrastructure and making sure systems run smoothly. </Strong></h3>
 
-- 🔭 I’m currently working on **a FRED Economic Data Ingestion Pipeline**
+- 🔭 I’m currently working towards an A.A.S in **Cloud Computing & Networking** at Montgomery College to develop a better foundation in Cloud & Network Infrastructure
 
 - ⚡ Fun fact **I enjoy weightlifting, art, chess, and tennis.**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/steven-ton-6207a1167" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/steven-ton-6207a1167" height="30" width="40" /></a>
+<a href="[https://linkedin.com/in/https://www.linkedin.com/in/steven-ton-6207a1167](https://www.linkedin.com/in/steventon00/)" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/steven-ton-6207a1167" height="30" width="40" /></a>
+<a href="" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/steven-ton-6207a1167" height="30" width="40" /></a>
 </p>
-<h3 align="left">Here is a look at my portfolio: </h3>
-<a href="https://ston00.github.io" target="blank"><img align="center" src="https://github.com/tandpfun/skill-icons/blob/main/icons/Github-Dark.svg" alt="https://ston00.github.io" height="30" width="40" /></a>
+<!-- <h3 align="left">Here is a look at my portfolio: </h3>
+<a href="https://ston00.github.io" target="blank"><img align="center" src="https://github.com/tandpfun/skill-icons/blob/main/icons/Github-Dark.svg" alt="https://ston00.github.io" height="30" width="40" /></a> -->
 </p>
 <h3 align="left">Add me on Chess! </h3>
 <a href="https://link.chess.com/friend/zlzPUj" target="blank">♟️<img align="center" alt="" height="30" width="40" /></a>
