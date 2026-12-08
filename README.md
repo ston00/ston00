@@ -1,9 +1,9 @@
 <h1 align="left"> <Strong>Hi 👋, I'm Steven</Strong></h1>
-<h3 align="left"> <Strong>🖥 I am a AI-native engineer with a focus on Amazon Bedrock to help me build a customer personalized LLM that tracks my everyday habits. </Strong></h3>
+<h3 align="left"> <Strong>🖥 I am a AI-native engineer with a focus on Amazon Bedrock </Strong></h3>
 
 
 - 🔭 I’m currently working towards an A.A.S in **Cloud Computing & Networking** at Montgomery College to develop a better understanding on how Cloud & Network Infrastructure work and how they they can be utilzied along side AI.
-
+- By leveraging Amazon Bedrock I plan on building a customer personalized LLM that tracks everyday habits and helps plan their weeks and recaps what they have done over the course of a year. 
 - ⚡ Hobbies **I enjoy are weightlifting, travel, cooking, chess, tennis, and other ways to levrage AI into my daily routine.**
 
 <h3 align="left">Connect with me:</h3>
