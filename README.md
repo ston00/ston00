@@ -1,5 +1,6 @@
 <h1 align="left"> <Strong>Hi 👋, I'm Steven</Strong></h1>
-<h3 align="left"> <Strong>🖥 I enjoy learning about AI & Cloud Engineering</Strong></h3>
+<h3 align="left"> <Strong>🖥 I am a AI-native engineer with a focus on Amazon Bedrock to help me build a customer personalized LLM that tracks my everyday habits. </Strong></h3>
+
 
 - 🔭 I’m currently working towards an A.A.S in **Cloud Computing & Networking** at Montgomery College to develop a better understanding on how Cloud & Network Infrastructure work and how they they can be utilzied along side AI.
 
